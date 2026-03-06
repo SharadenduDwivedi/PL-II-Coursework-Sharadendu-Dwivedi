@@ -6,7 +6,7 @@
 
 This Repository serves as a medium to submit assignments!
 
-Declaration : NO LLMs have been used in the process of making these assignment!
+Declaration : NO LLMs have been used in the process of making these assignment! Any AI-Detector saying otherwise is a false-positive alarm. 
 
 Thanks & Regards,
 Sharadendu Dwivedi
