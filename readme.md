@@ -6,5 +6,7 @@
 
 This Repository serves as a medium to submit assignments!
 
+Declaration : NO LLMs have been used in the process of making these assignment!
+
 Thanks & Regards,
 Sharadendu Dwivedi
